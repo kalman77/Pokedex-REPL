@@ -40,6 +40,12 @@ var CommandsReg = repl_types.Registry{
 			"         name, height, weight, stats and type(s) of the Pokemon",
 		Callback: CommandInspect,
 	},
+	"pokedex": {
+		Name: "pokedex",
+		Description: "It takes no arguments but prints a list of all \n" +
+			"         the names of the Pokemon the user has caught",
+		Callback: CommandPokedex,
+	},
 	"exit": {
 		Name:        "exit",
 		Description: "   Exit the Pokedex",

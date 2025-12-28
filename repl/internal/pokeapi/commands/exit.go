@@ -1,6 +1,7 @@
 package commands
 
 import (
+	"errors"
 	"fmt"
 	"os"
 
@@ -8,6 +9,10 @@ import (
 )
 
 func CommandExit(config *types.Config, args ...string) error {
+	if len(args) > 0 {
+		return errors.New("exit command takes no arguments!")
+	}
+
 	fmt.Println("\nClosing the Pokedex... Goodbye!")
 	os.Exit(0)
 	return nil

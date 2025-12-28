@@ -1,3 +1,3 @@
 module kalman77/pokedexcli
 
-go 1.23.5
+go 1.25.5
